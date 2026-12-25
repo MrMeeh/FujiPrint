@@ -1,0 +1,7 @@
+# X100VI 1.32 upstream evidence — 2026-12-25
+
+Corrects the scope of the December 18 checkpoint: the public release matrix is not the only evidence. [OpenFugaku issue #1069](https://github.com/openfugaku/openfugaku-tools/issues/1069) contains first-person collaborator reports dated December 8 and 11 of SD-started RAM execution on a physical factory-1.32 X100VI. The December 11 report describes working live view, photo, menu, playback and USB, plus a menu accent modification, with no flash writes reported. This is third-party self-reported evidence, not independent FujiPrint verification, and predates our discovery of it. It does not establish a supported install, recovery guarantees, native socket access, JPEG access from custom code or printer compatibility.
+
+[FujiKit protocol notes](https://github.com/maam00/fujikit/blob/main/docs/FUJIFILM-PROTOCOL.md) separately document host-side JPEG import and cite secure-profile 1.32 interoperability. Host access is not proof of an in-camera application API.
+
+Decision: upgrade native execution feasibility from no known physical report to upstream physical report, unverified by FujiPrint. Keep the existing acceptance gates. Do not install, extract, downgrade, flash or redistribute firmware. Prioritize a documented authorized adapter interface for JPEG selection and Wi-Fi station sockets, and independent host-side QX20 validation. No code or hardware tests performed for this documentation checkpoint.
